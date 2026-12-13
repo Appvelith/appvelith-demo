@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="canonical" href="https://appvelith.github.io/appvelith-demo/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appvelith Demo</title>
+<style>
+body {
+    background: #10141c;
+    color: white;
+    font-family: system-ui, sans-serif;
+    max-width: 750px;
+    margin: 80px auto;
+    padding: 24px;
+}
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    height: 250px;
+    background: #1e2633;
+    color: white;
+    border: 1px solid #46546a;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 16px;
+}
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    color: #70adff;
+}
+</style>
+</head>
+<body>
+<h1>Appvelith Word Counter</h1>
+<p>Publishing integration demonstration.</p>
+<textarea id="editor" placeholder="Type something..."></textarea>
+<div class="stats">
+    <span id="words">0 words</span>
+    <span id="chars">0 characters</span>
+</div>
+<p>Appvelith &mdash; Demo v0.1.0</p>
+<script>
+const editor = document.getElementById("editor");
+editor.addEventListener("input", () => {
+    const text = editor.value;
+    document.getElementById("words").textContent =
+        (text.trim() ? text.trim().split(/\s+/).length : 0) + " words";
+    document.getElementById("chars").textContent =
+        text.length + " characters";
+});
+</script>
+</body>
+</html>
