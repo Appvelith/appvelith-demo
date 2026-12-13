@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://appvelith.github.io/appvelith-demo/sitemap.xml
