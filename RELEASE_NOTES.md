@@ -1,0 +1,1 @@
+Initial publishing demonstration. Includes a functional offline word counter.
